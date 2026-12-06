@@ -1,0 +1,18 @@
+NEXUS Light Controller 2.11.1 — Correzioni desktop e dashboard
+
+- L'analisi audio e gli effetti restano identici alla versione 2.11.0.
+- Nei passaggi rapidi dashboard e pulsanti luci seguono lo stato di comando
+  emesso dalla app, senza attendere la telemetria ESP32 più lenta.
+- Lo stato del fumogeno rimane mostrato soltanto quando confermato dall'ESP.
+- Etichetta dashboard: comandi in tempo reale / conferma ESP32.
+- Logo NEXUS: PNG esplicito per le finestre Qt, ICO incorporato nell'EXE.
+- EXE singolo: controllo dei file estratti, riparazione cache danneggiata,
+  messaggio d'errore dettagliato e log avvio_2111.log in AppData\Local\NexusLight.
+
+INSTALLAZIONE: non occorre ricaricare il firmware su nessuno degli ESP32.
+Se l'EXE desktop precedente non si apriva, usa quello 2.11.1 oppure
+estrai il pacchetto completo in una cartella nuova.
+
+AVVERTENZA: durante i lampi velocissimi l'interfaccia rappresenta
+il comando software, non garantisce che ogni commutazione sia stata
+eseguita fisicamente dal relè. Test reali da effettuare su Windows.

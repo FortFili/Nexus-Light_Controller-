@@ -1,0 +1,21 @@
+NEXUS LIGHT CONTROLLER 2.11.2 – INSTALLAZIONE WINDOWS 10/11 x64
+
+1) Click destro sullo ZIP scaricato > Estrai tutto.
+2) Apri la cartella estratta.
+3) Doppio clic su Installa_NEXUS.cmd.
+4) L'installazione copia l'intera app in %LOCALAPPDATA%\Programs\NEXUS Light Controller
+   e crea l'icona NEXUS sul desktop e nel menu Start.
+5) Poi l'app si apre automaticamente; per i prossimi avvii usa l'icona del desktop.
+
+NON aprire l'app o lo script direttamente dall'anteprima dello ZIP senza estrarlo.
+NON spostare il file EXE senza il resto dei file: NEXUS include Python e librerie Qt.
+Se Windows indica un errore, apri la cartella di installazione ed esegui
+Diagnostica_NEXUS.cmd, oppure consulta il log:
+%LOCALAPPDATA%\NexusLight\avvio_installed.log
+
+Il programma non tocca il firmware ESP32 né il motore audio della 2.11.1.
+I profili e le chiavi salvati in AppData restano invariati.
+Per disinstallare: Impostazioni di Windows > App installate > NEXUS Light Controller.
+
+Nota: non è un file MSI. È un pacchetto di installazione per utente corrente,
+con script che crea l'app installata e le icone di Windows.

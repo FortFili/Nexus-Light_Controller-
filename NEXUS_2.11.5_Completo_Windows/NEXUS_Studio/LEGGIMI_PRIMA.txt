@@ -1,0 +1,25 @@
+NEXUS 2.10.0 – LEGGI PRIMA
+
+VERSIONE WINDOWS: 2.10.0
+
+INSTALLAZIONE APP
+- ZIP COMPLETO: estrai tutta la cartella NEXUS_Studio, poi avvia NEXUS_Light_Controller.exe.
+- APP SINGOLA: scarica NEXUS_2.10.0_Solo_App.exe, copialo sul Desktop e aprilo.
+  L'eseguibile contiene il runtime e lo estrae al primo avvio in AppData\Local.
+  Non servono le altre cartelle sul Desktop.
+
+AGGIORNAMENTO ESP32
+- Se ESP-CUCINA ha già la v5 della 2.9.0: NON ricaricare il firmware.
+- ESP-MOBILE: carica firmware/esp_mobile/esp_mobile.ino (v6).
+- ESP-MOBILE CH1: GPIO23 gruppo mobile; CH2: GPIO22 uscita extra.
+- MIC ESP-MOBILE: BCK26, WS25, DATA33 invariati.
+- Arduino IDE: Strumenti → Erase All Flash Before Sketch Upload → Disabled.
+- Credenziali e chiavi di abbinamento non vengono rigenerate.
+
+AUDIO
+- AUTO sceglie i cambi in base a segnale, dinamica, battiti, voce e bassi.
+- Pausa musicale più prudente, evitando lunghi spegnimenti non voluti.
+- Pulse Music: audio digitale Windows/WASAPI, non API privata diretta del player.
+- Il rilevamento audio non garantisce tempo perfetto su qualunque brano o impianto.
+
+NOTA PRIVACY: il pacchetto contiene le tue chiavi di abbinamento, non pubblicarlo.

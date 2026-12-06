@@ -1,0 +1,19 @@
+NEXUS 2.10.0 – Aggiornamento del 06/12/2026
+
+- ESP-MOBILE CH1: GPIO23 (4 luci), CH2 extra: GPIO22 (non più GPIO16).
+- Aggiorna lo sketch ESP-MOBILE: il nuovo marcatore è NEXUS/FW/mobile/v6.
+- Rilevamento di silenzio più conservativo: evita pause false tra due battiti.
+- Attesa del drop breve: al massimo 320 ms; torna a seguire la canzone.
+- Riconoscimento dei punti forti più reattivo; gli impulsi di fumo musicali
+  vengono valutati anche su accenti forti, sempre con pausa firmware attiva.
+- Più rapidità nel riassegnare le luci ai battiti utilizzando KEYS rapido.
+- Strobo automatico con ancora di fase stabile durante ciascun drop.
+- Animazione iniziale centrata, autore Filippo Grosso, transizioni più fluide.
+- Logo NEXUS sull'eseguibile. Disponibile EXE singolo autoestraente per desktop.
+
+La sincronizzazione degli accenti vocali non è un riconoscimento del testo
+né una garanzia di latenza misurata: richiede taratura sulla sorgente reale.
+
+Non ricaricare il firmware ESP-CUCINA se utilizza già la 2.9.0 (v5).
+ESP-MOBILE deve essere aggiornato alla v6 per usare l'uscita su GPIO22.
+Conserva Erase All Flash Before Sketch Upload = Disabled.

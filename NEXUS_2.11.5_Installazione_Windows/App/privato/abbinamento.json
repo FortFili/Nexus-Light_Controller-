@@ -1,0 +1,12 @@
+{
+  "relay": {
+    "key": "64dc33068efc2a9889159fe25d045e2a80966496f3c4cde47b07b603cddfc558",
+    "ap": "X9T7cwjPdowxz1tV",
+    "ota": "siWBt8tsAzcEuDTK7XVcJCIQ2h8"
+  },
+  "audio": {
+    "key": "65aa4b43c2409756b4564c74f956b4359a3b74d7b548991ede85cec6138f73eb",
+    "ap": "0r7Eg1Nuw0FXxmm8",
+    "ota": "wWhB7n6LNYx6udh8wi5xEQjRfiE"
+  }
+}

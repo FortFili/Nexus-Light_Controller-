@@ -1,0 +1,6 @@
+privato/
+firmware/*/nexus_keys.h
+.venv*/
+.pio/
+__pycache__/
+*.pyc

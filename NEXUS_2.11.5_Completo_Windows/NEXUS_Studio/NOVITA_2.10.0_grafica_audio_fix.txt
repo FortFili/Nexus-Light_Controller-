@@ -1,0 +1,14 @@
+NEXUS Light Controller 2.10.0 – tweak grafica/audio/fumo
+
+Modifiche incluse:
+- Dashboard palco: macchina del fumo grafica lunga in fondo al palco.
+- Pagina fumo: anteprima grafica della macchina del fumo.
+- Splash screen: barra di caricamento più fluida e intro percepita più rapida.
+- AUTO musica: più uso di luci singole e coppie piccole nei passaggi melodici/scalari.
+- AUTO musica mobile: impulso leggermente più corto per seguire meglio il ritmo.
+- Fumo AUTO musica: nuova opzione "Corta / Lunga" nelle impostazioni.
+- Trigger fumo musicale più reattivo su drop, punti forti e accenti forti.
+
+Firmware:
+- Nessuna modifica obbligatoria ai firmware per questo pacchetto.
+- ESP-MOBILE resta con CH1=GPIO23 e CH2=GPIO22 nella base 2.10.0.

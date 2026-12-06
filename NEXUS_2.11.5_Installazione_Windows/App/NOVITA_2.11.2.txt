@@ -1,0 +1,12 @@
+NEXUS 2.11.2 – Pacchetto di installazione Windows
+
+- Versione installabile nella cartella %LOCALAPPDATA%\Programs\NEXUS Light Controller.
+- Icona NEXUS creata automaticamente sul desktop e nel menu Start.
+- Disinstallazione disponibile in Applicazioni installate di Windows.
+- Nuovo launcher Windows NON autoestraente: usa direttamente il runtime della cartella installata.
+- Percorso plugin grafici Qt esplicito per ridurre i problemi di avvio.
+- Diagnostica_NEXUS.cmd per visualizzare eventuali errori di Windows/Python/Qt.
+- Nessuna modifica ad audio, effetti, firmware, GPIO e Wi-Fi rispetto alla 2.11.1.
+
+ATTENZIONE: per installare estrai tutto lo ZIP, poi fai doppio clic su Installa_NEXUS.cmd.
+La connessione ai tuoi ESP32 e la macchina del fumo non sono stati collaudati fisicamente.

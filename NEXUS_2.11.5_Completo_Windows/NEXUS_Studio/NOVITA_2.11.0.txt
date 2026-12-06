@@ -1,0 +1,17 @@
+NEXUS 2.11.0 — Fumo corto, palco compatto e luci singole a ritmo
+
+- Risolto un errore vero della 2.10: Fumo AUTO Corta richiedeva 4.500 ms di
+  pausa al firmware, che accetta da 5.000 ms. Ora chiede 5.000 ms.
+- Fumo Corta: impulsi da 250 a 1.150 ms con fmax=1.200 ms; Lunga fino a 5 s.
+- Erogazione musicale: breve attesa dei drop durante riconfigurazione,
+  conferma e stato leggibile nelle Impostazioni → Profili e fumo.
+- Dashboard palco/pianta: piccola macchina del fumo in basso senza la scritta
+  sovrapposta; indicatore ON/OFF basato sullo stato autenticato di ESP-CUCINA.
+- AUTO: nelle parti melodiche e nelle crescite privilegia singoli proiettori;
+  i gruppi completi restano per drop e forti accenti.
+- Impulsi delle luci singole ridotti per distinguere meglio i battiti.
+- Fumo musicale Corta/Lunga resta in Impostazioni → Profili e fumo.
+- Versione Windows 2.11.0, firmware ESP-CUCINA v5 / ESP-MOBILE v6 invariati.
+
+Test software eseguibili sotto Linux; non verificato su impianto ESP32 reale
+né con brani registrati. I relè hanno limiti hardware e temporizzazioni locali.
